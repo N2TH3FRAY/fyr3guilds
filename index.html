@@ -775,7 +775,7 @@ footer p+p{margin-top:0.4rem;font-size:0.58rem;opacity:0.4;}
         <div class="gallery-hero-meta">
           <div class="gallery-hero-tag"><span>🔥</span> Guild Hall · Season 23</div>
           <div class="gallery-hero-title" id="heroTitle">The Grand Assembly</div>
-          <div class="gallery-hero-desc" id="heroDesc">FYR3's full roster gathered in the Guild Hall — celebrating our Season 23 #3 Grandmasters. Every member a warrior, every season a victory.</div>
+          <div class="gallery-hero-desc" id="heroDesc">FYR3's gathered in the Guild Hall — celebrating our Season 23 #3 Grandmasters. Every member a warrior, every season a victory.</div>
         </div>
         <div class="gallery-members-featured" id="heroMembers">
           <span class="member-chip chip-gold">👑 N2Th3Fray</span>
@@ -824,32 +824,17 @@ footer p+p{margin-top:0.4rem;font-size:0.58rem;opacity:0.4;}
           </div>
         </div>
       </div>
-      <div class="gallery-thumb" onclick="setHero(3); openFS(3)">
-        <img src="images/guild_hall_3.png" alt="FYR3 Guild Hall All Members">
-        <div class="gallery-thumb-content">
-          <div class="thumb-label">🌍 Full Roster · Season 23</div>
-          <div class="thumb-title">The Full Fire</div>
-          <div class="thumb-members">
-            <span class="thumb-member">Mr Speedy Frozales</span>
-            <span class="thumb-member">Brieanne</span>
-            <span class="thumb-member">Pinata</span>
-            <span class="thumb-member">Lenarch</span>
-            <span class="thumb-member">Diogoart</span>
-          </div>
-        </div>
-      </div>
     </div>
 
     <div class="gallery-nav-dots">
       <button class="g-dot active" id="dot0" onclick="setHero(0)"></button>
       <button class="g-dot" id="dot1" onclick="setHero(1)"></button>
       <button class="g-dot" id="dot2" onclick="setHero(2)"></button>
-      <button class="g-dot" id="dot3" onclick="setHero(3)"></button>
     </div>
 
     <div class="gallery-stat-row">
       <div class="g-stat">
-        <div class="g-stat-num">4</div>
+        <div class="g-stat-num">3</div>
         <div class="g-stat-label">Epic Screenshots</div>
       </div>
       <div class="g-stat">
@@ -976,7 +961,7 @@ const GALLERY_DATA = [
     img:'images/guild_hall_4.png',
     tag:'🔥 Grand Assembly · All Members',
     title:'The Grand Assembly',
-    desc:'FYR3\'s full roster gathered in the Guild Hall — celebrating our Season 23 #3 Grandmasters. Every member a warrior, every season a victory.',
+    desc:'FYR3\'s gathered in the Guild Hall — celebrating our Season 23 #3 Grandmasters. Every member a warrior, every season a victory.',
     members:[
       {n:'👑 N2Th3Fray',c:'chip-gold'},{n:'🛡️ P3pp3r',c:'chip-fire'},{n:'⚔️ goofygoof35_97',c:'chip-fire'},
       {n:'🔥 Plague',c:'chip-fire'},{n:'⚔️ Shiluro',c:'chip-green'},{n:'⚡ aus',c:'chip-blue'},
@@ -1006,17 +991,6 @@ const GALLERY_DATA = [
       {n:'⚡ aus',c:'chip-blue'},{n:'✦ Brieanne',c:'chip-blue'},{n:'🔥 Plague',c:'chip-fire'}
     ]
   },
-  {
-    img:'images/guild_hall_3.png',
-    tag:'🌍 Full Roster · Season 23',
-    title:'The Full Fire',
-    desc:'Every fire has its source. Every warrior has their place. This is FYR3 in full force — united, fierce, and unstoppable. Rank #3 belongs to us.',
-    members:[
-      {n:'🐎 Mr Speedy',c:'chip-blue'},{n:'✦ Brieanne',c:'chip-blue'},{n:'🎪 Pinata',c:'chip-purple'},
-      {n:'⚔️ Lenarch',c:'chip-fire'},{n:'🎨 Diogoart',c:'chip-green'},{n:'⚔️ Floppy',c:'chip-green'},
-      {n:'✦ Asther_XZ',c:'chip-fire'},{n:'⚡ Terratails',c:'chip-fire'}
-    ]
-  }
 ];
 
 let activeHero = 0;
