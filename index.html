@@ -95,6 +95,10 @@ section{position:relative;z-index:2;}
 .mission-text p strong{color:var(--fire-2);}
 .mission-quote{font-family:'Cinzel',serif;font-size:0.8rem;letter-spacing:0.1em;color:var(--fire-2);margin-top:1.8rem;border-top:1px solid var(--border-hot);padding-top:1.2rem;font-style:italic;}
 .mission-cards{display:flex;flex-direction:column;gap:1.2rem;}
+.mission-icon-boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin:2.2rem auto 0;max-width:900px;}
+.mission-icon-box{min-height:105px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1.6rem;background:linear-gradient(145deg,rgba(0,70,220,0.10),rgba(8,12,28,0.78));border:1px solid var(--border-hot);border-bottom:2px solid var(--fire-2);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);}
+.mission-icon-box h3{font-family:'Cinzel',serif;color:var(--fire-2);font-size:0.95rem;letter-spacing:0.16em;text-transform:uppercase;}
+@media(max-width:600px){.mission-icon-boxes{grid-template-columns:1fr;}}
 .mission-card{padding:1.6rem;background:rgba(0,70,220,0.04);border:1px solid var(--border-hot);border-left:3px solid var(--fire-4);clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);opacity:0;transform:translateX(40px);transition:opacity 0.5s ease,transform 0.5s ease,background 0.3s,box-shadow 0.3s;}
 .mission-card.vis{opacity:1;transform:translateX(0);}
 .mission-card:hover{background:rgba(0,70,220,0.09);box-shadow:-3px 0 25px rgba(0,70,220,0.25);}
@@ -773,6 +777,10 @@ footer p+p{margin-top:0.4rem;font-size:0.58rem;opacity:0.4;}
           <div class="mc-desc">Multi-cultural & Language-diverse community. One FYR3. One family. One goal.</div>
         </div>
       </div>
+    </div>
+    <div class="mission-icon-boxes">
+      <div class="mission-icon-box"><h3>FYR3 Icons</h3></div>
+      <div class="mission-icon-box"><h3>1C3 Icons</h3></div>
     </div>
   </div>
 </section>
