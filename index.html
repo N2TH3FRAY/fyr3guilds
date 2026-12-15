@@ -816,19 +816,6 @@ footer p+p{margin-top:0.4rem;font-size:0.58rem;opacity:0.4;}
           <div class="gallery-hero-title" id="heroTitle">The Grand Assembly</div>
           <div class="gallery-hero-desc" id="heroDesc">FYR3's gathered in the Guild Hall — celebrating our Season 23 #3 Grandmasters. Every member a warrior, every season a victory.</div>
         </div>
-        <div class="gallery-members-featured" id="heroMembers">
-          <span class="member-chip chip-gold">👑 N2Th3Fray</span>
-          <span class="member-chip chip-fire">🛡️ P3pp3r</span>
-          <span class="member-chip chip-fire">⚔️ goofygoof35_97</span>
-          <span class="member-chip chip-fire">🔥 Plague</span>
-          <span class="member-chip chip-green">⚔️ Shiluro</span>
-          <span class="member-chip chip-blue">⚡ aus</span>
-          <span class="member-chip chip-purple">✦ GamblingNerd</span>
-          <span class="member-chip chip-fire">⚡ Terratails</span>
-          <span class="member-chip chip-fire">🔥 Brieanne</span>
-          <span class="member-chip chip-blue">✦ CalamityCatz</span>
-          <span class="member-chip chip-green">⚔️ Asther_XZ</span>
-        </div>
       </div>
     </div>
 
@@ -1069,8 +1056,6 @@ function setHero(i) {
     document.getElementById('heroTitle').textContent = d.title;
     document.getElementById('heroDesc').textContent = d.desc;
     document.querySelector('.gallery-hero-tag').innerHTML = '<span>🔥</span> ' + d.tag;
-    const mc = document.getElementById('heroMembers');
-    mc.innerHTML = d.members.map(m => `<span class="member-chip ${m.c}">${m.n}</span>`).join('');
     heroBg.style.opacity = '1';
   }, 300);
   document.querySelectorAll('.g-dot').forEach((dot,idx) => dot.classList.toggle('active', idx === i));
