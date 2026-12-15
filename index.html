@@ -425,6 +425,45 @@ section{position:relative;z-index:2;}
 .g-stat-num { font-family: 'Cinzel Decorative', serif; font-size: 1.6rem; font-weight: 700; background: linear-gradient(135deg,var(--fire-1),var(--fire-3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 0 12px rgba(0,140,255,0.4)); }
 .g-stat-label { font-family: 'Cinzel', serif; font-size: 0.52rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-dim); }
 
+.season-history {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 1rem;
+  max-width: 1120px;
+  margin: 1.75rem auto 0;
+  padding: 0 1rem;
+}
+.season-history-card {
+  flex: 1 1 175px;
+  max-width: 205px;
+  min-width: 150px;
+  text-align: center;
+  padding: 1.1rem 1rem;
+  background: linear-gradient(145deg, rgba(0,70,220,0.10), rgba(8,12,28,0.78));
+  border: 1px solid var(--border-hot);
+  clip-path: polygon(9px 0%,100% 0%,calc(100% - 9px) 100%,0% 100%);
+}
+.season-history-season {
+  color: var(--fire-2);
+  font: 700 0.72rem 'Cinzel', serif;
+  letter-spacing: 0.16em;
+  margin-bottom: 0.45rem;
+}
+.season-history-result {
+  color: var(--text);
+  font: 700 0.88rem 'Cinzel', serif;
+  line-height: 1.45;
+}
+.season-history-note {
+  color: var(--text-dim);
+  font-size: 0.65rem;
+  margin-top: 0.35rem;
+  letter-spacing: 0.04em;
+}
+
+
 .gallery-scan-line {
   position: absolute;
   top: 0; left: -100%;
@@ -842,12 +881,35 @@ footer p+p{margin-top:0.4rem;font-size:0.58rem;opacity:0.4;}
         <div class="g-stat-label">Members Featured</div>
       </div>
       <div class="g-stat">
-        <div class="g-stat-num">4</div>
+        <div class="g-stat-num">5</div>
         <div class="g-stat-label">Seasons Documented</div>
       </div>
       <div class="g-stat">
         <div class="g-stat-num">#3</div>
         <div class="g-stat-label">Rank Held</div>
+      </div>
+    </div>
+    <div class="season-history" aria-label="FYR3 season achievements">
+      <div class="season-history-card">
+        <div class="season-history-season">SEASON 23</div>
+        <div class="season-history-result">#3 Grandmasters</div>
+      </div>
+      <div class="season-history-card">
+        <div class="season-history-season">SEASON 22</div>
+        <div class="season-history-result">#8 Champions</div>
+      </div>
+      <div class="season-history-card">
+        <div class="season-history-season">SEASON 21</div>
+        <div class="season-history-result">#19 Champions</div>
+        <div class="season-history-note">A season to breathe</div>
+      </div>
+      <div class="season-history-card">
+        <div class="season-history-season">SEASON 20</div>
+        <div class="season-history-result">#4 Champions</div>
+      </div>
+      <div class="season-history-card">
+        <div class="season-history-season">SEASON 19</div>
+        <div class="season-history-result">#4 Champions</div>
       </div>
     </div>
   </div>
