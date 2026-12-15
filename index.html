@@ -98,6 +98,11 @@ section{position:relative;z-index:2;}
 .mission-icon-boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin:2.2rem auto 0;max-width:900px;}
 .mission-icon-box{min-height:105px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1.6rem;background:linear-gradient(145deg,rgba(0,70,220,0.10),rgba(8,12,28,0.78));border:1px solid var(--border-hot);border-bottom:2px solid var(--fire-2);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);}
 .mission-icon-box h3{font-family:'Cinzel',serif;color:var(--fire-2);font-size:0.95rem;letter-spacing:0.16em;text-transform:uppercase;}
+.mission-icon-artwork{display:flex;justify-content:center;align-items:center;gap:1rem;width:100%;margin-top:1rem;}
+.mission-icon-artwork img{display:block;width:25%;max-width:150px;height:auto;object-fit:contain;}
+.mission-icon-box.has-art{flex-direction:column;justify-content:flex-start;}
+@media(max-width:600px){.mission-icon-artwork img{width:25%;max-width:115px;}}
+
 @media(max-width:600px){.mission-icon-boxes{grid-template-columns:1fr;}}
 .mission-card{padding:1.6rem;background:rgba(0,70,220,0.04);border:1px solid var(--border-hot);border-left:3px solid var(--fire-4);clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);opacity:0;transform:translateX(40px);transition:opacity 0.5s ease,transform 0.5s ease,background 0.3s,box-shadow 0.3s;}
 .mission-card.vis{opacity:1;transform:translateX(0);}
@@ -779,7 +784,13 @@ footer p+p{margin-top:0.4rem;font-size:0.58rem;opacity:0.4;}
       </div>
     </div>
     <div class="mission-icon-boxes">
-      <div class="mission-icon-box"><h3>FYR3 Icons</h3></div>
+      <div class="mission-icon-box has-art">
+        <h3>FYR3 Icons</h3>
+        <div class="mission-icon-artwork">
+          <img src="images/FYR3%20Flaming%20Gold%20Shield%20Emblem.png" alt="FYR3 flaming gold shield emblem">
+          <img src="images/FYR3%20Shield%20Amidst%20Dragonfire.png" alt="FYR3 shield amidst dragon fire">
+        </div>
+      </div>
       <div class="mission-icon-box"><h3>1C3 Icons</h3></div>
     </div>
   </div>
